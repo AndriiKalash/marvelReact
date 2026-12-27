@@ -44,5 +44,8 @@
   },
   "devDependencies": {
     "sass": "^1.38.0"
+  },
+  "engines": {
+    "node": "22.x"
   }
 }
